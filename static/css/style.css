@@ -1,0 +1,12 @@
+:root{--bg:#f6f7fb;--accent:#2b6cb0;--bot:#e6eef9;--me:#dfe7ff}
+*{box-sizing:border-box}
+body{font-family:Inter,Arial,Helvetica,sans-serif;background:var(--bg);display:flex;align-items:center;justify-content:center;height:100vh;margin:0}
+.chat-container{width:360px;background:white;border-radius:12px;box-shadow:0 6px 24px rgba(20,20,50,0.08);overflow:hidden;display:flex;flex-direction:column}
+.chat-header{background:linear-gradient(90deg,var(--accent),#2c5282);color:white;padding:14px 16px;font-weight:600}
+.chat-box{padding:16px;flex:1;overflow:auto}
+.bot-msg,.user-msg{max-width:85%;padding:10px 12px;border-radius:10px;margin-bottom:10px}
+.bot-msg{background:var(--bot);align-self:flex-start}
+.user-msg{background:var(--me);align-self:flex-end}
+.chat-form{display:flex;border-top:1px solid #eee;padding:10px}
+#message-input{flex:1;padding:10px;border-radius:8px;border:1px solid #ddd;margin-right:8px}
+#send-btn{padding:8px 12px;border-radius:8px;background:var(--accent);color:white;border:none}

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Student Help Desk Chatbot</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <div class="chat-container">
+    <header class="chat-header">Student Help Desk</header>
+    <div id="chat-box" class="chat-box">
+      <div class="bot-msg">Hi! I'm the Student Help Desk bot. Ask me about admissions, fees, timetable, library, or contact info.</div>
+    </div>
+    <form id="chat-form" class="chat-form" onsubmit="return false;">
+      <input id="message-input" placeholder="Type your question..." autocomplete="off">
+      <button id="send-btn">Send</button>
+    </form>
+  </div>
+  <script src="/static/js/chat.js"></script>
+</body>
+</html>
